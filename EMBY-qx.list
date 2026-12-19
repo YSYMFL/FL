@@ -1,6 +1,6 @@
 # 规则名称: EMBY
 
-# 规则统计: 52
+# 规则统计: 53
 
 host-suffix, entertang.work, proxy
 host-suffix, imetyou.top, proxy
@@ -52,5 +52,6 @@ host-suffix, goldenarch.qzz.io, proxy
 host-suffix, saga8.dpdns.org, proxy
 host-suffix, wangjunqiang.indevs.in, proxy
 host-suffix, ccemby.eu.org, proxy
+host-suffix, yuchu.tv, proxy
 host-keyword, yusen, proxy
 host-keyword, emos, proxy

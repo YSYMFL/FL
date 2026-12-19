@@ -1,6 +1,6 @@
 # 规则名称: EMBY
 
-# 规则统计: 52
+# 规则统计: 53
 
 DOMAIN-SUFFIX,entertang.work
 DOMAIN-SUFFIX,imetyou.top
@@ -52,5 +52,6 @@ DOMAIN-SUFFIX,goldenarch.qzz.io
 DOMAIN-SUFFIX,saga8.dpdns.org
 DOMAIN-SUFFIX,wangjunqiang.indevs.in
 DOMAIN-SUFFIX,ccemby.eu.org
+DOMAIN-SUFFIX,yuchu.tv
 DOMAIN-KEYWORD,yusen
 DOMAIN-KEYWORD,emos

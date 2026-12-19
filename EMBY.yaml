@@ -1,6 +1,6 @@
 # 规则名称: EMBY
 
-# 规则统计: 52
+# 规则统计: 53
 
 no_resolve: true
 
@@ -56,6 +56,7 @@ domain_suffix_set:
   - wangjunqiang.indevs.in
 
   - ccemby.eu.org
+  - yuchu.tv
 domain_keyword_set:
   - yusen
   - emos
